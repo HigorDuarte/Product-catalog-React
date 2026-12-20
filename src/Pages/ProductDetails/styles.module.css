@@ -1,0 +1,29 @@
+.container{
+    padding: 0;
+
+    main {
+        padding: 0;
+        border: 1px solid black;
+
+        h1 {
+            background-color: antiquewhite;
+        }
+
+        h1, p {
+            padding: 1rem;
+        }
+    
+        p {
+            font-size: 1.3rem;
+        }
+
+        p > span {
+            color: red;
+        }
+
+        button {
+            width: 6rem;
+        }
+    }
+}
+

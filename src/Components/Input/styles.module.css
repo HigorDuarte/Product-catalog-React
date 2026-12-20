@@ -1,0 +1,11 @@
+input.inputSearch {
+    width: 18rem;
+    padding: .7rem;
+    font-size: 1rem;
+    border-radius: .4rem;
+}
+
+.inputSearch:focus {
+    color: rgb(235, 115, 35);
+    border: 1px solid rgb(235, 115, 35);
+}

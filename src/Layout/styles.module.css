@@ -1,0 +1,46 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+    
+    .layoutMain {
+        flex: 1;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 1.5rem 1rem;
+    }
+
+    header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+
+        background-color: rgb(235, 115, 35);
+        color: white;
+        
+        
+        padding: 1rem;
+
+        ul{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 1rem;
+
+            a {
+                cursor: pointer;
+                text-decoration: none;
+                font-size: 1.3rem;
+                color: white;
+            }
+        }
+    }
+
+    footer {
+        padding: .9rem;
+        background-color: rgb(235, 115, 35);
+        color: white;
+    }
+}

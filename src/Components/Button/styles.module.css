@@ -1,0 +1,13 @@
+    .componentButton{
+        padding: .7rem 1.2rem;
+        margin: 1rem;
+
+        background-color: #aaaaaa76;
+        box-shadow: 6px 4px 7px 1px rgba(0, 0, 0, 0.541);
+
+        border-radius: .2rem;
+        border: none;
+        
+        font-size: .9rem;        
+        cursor: pointer;
+    }
